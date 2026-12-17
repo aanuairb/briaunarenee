@@ -103,13 +103,13 @@ header{position:sticky;top:10px;z-index:30;margin:10px max(3vw,10px) 0}
 .hk:nth-child(2){transform:rotate(.8deg)}.hk:nth-child(3){transform:rotate(-.6deg)}
 @media(max-width:860px){.hooks{grid-template-columns:minmax(0,1fr)}}
 
-.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
 .still{margin:0}
 .still .ph{aspect-ratio:4/5;border-radius:6px;background:#eee center/cover;border:8px solid #fff;box-shadow:0 22px 40px -28px rgba(43,29,22,.7)}
-.still:nth-child(1) .ph{transform:rotate(-1.2deg)}.still:nth-child(3) .ph{transform:rotate(1.2deg)}
+.still:nth-child(3n+1) .ph{transform:rotate(-1.2deg)}.still:nth-child(3n) .ph{transform:rotate(1.2deg)}.still:nth-child(5) .ph{transform:rotate(.6deg)}
 .still figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-top:12px;font-size:13.5px;color:var(--muted)}
 .still figcaption .hand{font-size:21px}
-@media(max-width:820px){.sgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.still .ph{border-width:4px}.still figcaption{flex-direction:column;gap:0;font-size:12px}.still figcaption .hand{font-size:17px}}
+@media(max-width:820px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.still .ph{border-width:4px}.still figcaption{flex-direction:column;gap:0;font-size:12px}.still figcaption .hand{font-size:17px}}
 
 .sb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .panel h3{margin:16px 0 6px;font-size:21px}
